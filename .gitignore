@@ -25,3 +25,11 @@ native/ios/Pods/
 native/ios/*.xcworkspace
 native/ios/Chip/main.lynx.bundle
 native/android/.kotlin/
+
+# Build outputs and secrets
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+.env.*
