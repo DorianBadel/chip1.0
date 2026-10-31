@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#050605</color>
+    <!-- The bg token in src/theme/tokens.css; values-night holds the AMOLED black. -->
+    <color name="chip_bg">#F4F3EE</color>
+</resources>

@@ -1,0 +1,42 @@
+name: Android APK
+
+# Builds a debug APK in the cloud so nothing has to be installed locally.
+# Push to GitHub, open the Actions tab, download the "chip-debug-apk" artifact
+# and install it on the phone (adb install, or copy the file over and open it).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Build the Lynx bundle
+        run: |
+          bun install --frozen-lockfile
+          bun run build
+          bun run bundle:android
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Assemble debug APK
+        working-directory: native/android
+        run: ./gradlew --no-daemon assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chip-debug-apk
+          path: native/android/app/build/outputs/apk/debug/app-debug.apk

@@ -1,0 +1,30 @@
+Row: 0 _id=1000000555, _display_name=Screenshot_20231027-160552.png, relative_path=Pictures/Screenshots/, is_trashed=0, date_modified=1698415554, datetaken=1698415552702, is_favorite=0
+Row: 1 _id=1000001205, _display_name=Screenshot_20240522-102740.png, relative_path=Pictures/Screenshots/, is_trashed=0, date_modified=1716366461, datetaken=1716366460379, is_favorite=0
+Row: 2 _id=1000003980, _display_name=Screenshot_20241115-102743.png, relative_path=Pictures/Screenshots/, is_trashed=0, date_modified=1731662863, datetaken=1731662863346, is_favorite=0
+Row: 3 _id=1000005516, _display_name=DSC01027.JPG, relative_path=Pictures (1)/MyCollections/d_o/, is_trashed=0, date_modified=1680890662, datetaken=NULL, is_favorite=0
+Row: 4 _id=1000005847, _display_name=IMG_20220910_102700.jpg, relative_path=DCIM/OP7/, is_trashed=0, date_modified=1680879058, datetaken=NULL, is_favorite=0
+Row: 5 _id=1000008305, _display_name=IMG_20231027_160130743.jpg, relative_path=DCIM/Food/, is_trashed=0, date_modified=1698415293, datetaken=1698415293000, is_favorite=0
+Row: 6 _id=1000008306, _display_name=IMG_20231027_173131466.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1698420691, datetaken=1698420691000, is_favorite=0
+Row: 7 _id=1000008308, _display_name=IMG_20231027_173133619.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1698420693, datetaken=1698420693000, is_favorite=0
+Row: 8 _id=1000009828, _display_name=IMG_20240820_143102726.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1724157065, datetaken=1724157063000, is_favorite=0
+Row: 9 _id=1000010395, _display_name=IMG_20241212_133410278.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1734006854, datetaken=1734006853000, is_favorite=0
+Row: 10 _id=1000010800, _display_name=IMG_20250118_102759601.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1737192479, datetaken=1737192479000, is_favorite=0
+Row: 11 _id=1000035085, _display_name=IMG-20251027-WA0000.jpeg, relative_path=Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/, is_trashed=0, date_modified=1761555567, datetaken=1761555567046, is_favorite=0
+Row: 12 _id=1000035095, _display_name=IMG_20251027_111057.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761563457, datetaken=1761563457986, is_favorite=0
+Row: 13 _id=1000035096, _display_name=IMG_20251027_111259.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761563579, datetaken=1761563579107, is_favorite=0
+Row: 14 _id=1000035097, _display_name=IMG_20251027_111639.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761563799, datetaken=1761563799731, is_favorite=0
+Row: 15 _id=1000035098, _display_name=IMG_20251027_113123.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761564683, datetaken=1761564683798, is_favorite=0
+Row: 16 _id=1000035099, _display_name=IMG_20251027_113414.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761564854, datetaken=1761564854182, is_favorite=0
+Row: 17 _id=1000035168, _display_name=IMG_20251027_170734.jpg, relative_path=DCIM/Food/, is_trashed=0, date_modified=1761584854, datetaken=1761584854084, is_favorite=0
+Row: 18 _id=1000035199, _display_name=IMG_20251027_224953.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761605394, datetaken=1761605394113, is_favorite=0
+Row: 19 _id=1000035200, _display_name=IMG_20251027_224957.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761605397, datetaken=1761605397977, is_favorite=0
+Row: 20 _id=1000038698, _display_name=IMG_20251224_102748.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1766568468, datetaken=1766568468067, is_favorite=0
+Row: 21 _id=1000049402, _display_name=Pasted image 20250520102750.png, relative_path=Documents/BigVault/99 - Meta/Images/, is_trashed=0, date_modified=1779627371, datetaken=NULL, is_favorite=0
+Row: 22 _id=1000061139, _display_name=IMG_20261027_135153.jpg, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1793105513, datetaken=1793105513745, is_favorite=0
+Row: 0 _id=1000011961, _display_name=VID_20231213_065102721.mp4, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1702446708, datetaken=1702446708000, is_favorite=0
+Row: 1 _id=1000035103, _display_name=VID_20251027_130008.mp4, relative_path=DCIM/Camera/, is_trashed=0, date_modified=1761570018, datetaken=1761570018000, is_favorite=0
+Row: 2 _id=1000035190, _display_name=VID_20251027_202200_DOLBY.mp4, relative_path=DCIM/Concerts/, is_trashed=0, date_modified=1761596539, datetaken=1761596539000, is_favorite=0
+Row: 3 _id=1000035191, _display_name=VID_20251027_211335_DOLBY.mp4, relative_path=DCIM/Concerts/, is_trashed=0, date_modified=1761599661, datetaken=1761599661000, is_favorite=0
+Row: 4 _id=1000035192, _display_name=VID_20251027_215006.mp4, relative_path=DCIM/Concerts/, is_trashed=0, date_modified=1761601812, datetaken=1761601812000, is_favorite=0
+Row: 5 _id=1000035193, _display_name=VID_20251027_221510_DOLBY.mp4, relative_path=DCIM/Concerts/, is_trashed=0, date_modified=1761603361, datetaken=1761603361000, is_favorite=0
+Row: 6 _id=1000035194, _display_name=VID_20251027_223024_DOLBY.mp4, relative_path=DCIM/Concerts/, is_trashed=0, date_modified=1761604243, datetaken=1761604243000, is_favorite=0

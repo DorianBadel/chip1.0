@@ -1,0 +1,19 @@
+== DCIM/Camera
+-rw-rw---- 1 u0_a312 media_rw   1464868 2024-10-26 17:15 IMG_20241026_171536282.jpg
+== DCIM/Nature
+-rw-rw---- 1 u0_a312 media_rw  4400889 2024-10-26 16:54 IMG_20241026_165455356.jpg
+== Pictures/Beer
+== DCIM/Food
+== any .trashed files with expiry stamp from today (>=1795600000):
+/sdcard/DCIM/Camera/.trashed-1795622234-IMG_20261024_175449.jpg
+/sdcard/DCIM/Camera/.trashed-1795622234-IMG_20261024_171552.jpg
+/sdcard/DCIM/Screenshots/.trashed-1795622234-Screenshot_2026-10-23-19-14-03-680_chat.simplex.app.jpg
+/sdcard/DCIM/Screenshots/.trashed-1795622234-Screenshot_2026-10-24-16-38-12-415_app.chip.jpg
+/sdcard/DCIM/Creative/.trashed-1795620683-IMG_20250227_163046210.jpg
+/sdcard/DCIM/Creative/.trashed-1795620683-IMG_20250903_211406.jpg
+/sdcard/Pictures/Screenshots/.trashed-1795622234-Screenshot_20231026-215054.png
+/sdcard/Pictures/Screenshots/.trashed-1795622234-Screenshot_20231026-232510.png
+/sdcard/Pictures/Screenshots/.trashed-1795622234-Screenshot_20231026-232444.png
+/sdcard/Pictures/Screenshots/.trashed-1795622234-Screenshot_20231026-232505.png
+/sdcard/Pictures/Beer/.trashed-1795622234-IMG_20261025_191507.jpg
+== files changed in the last 60 min under DCIM/Pictures:

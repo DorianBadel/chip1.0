@@ -1,0 +1,576 @@
+/* Global element defaults and the small set of layout primitives.
+   Everything is rectangles, hairlines and monospace text. */
+
+text {
+  font-family: var(--font);
+  color: var(--fg);
+  font-size: var(--fs-md);
+}
+
+.screen {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+}
+
+.grow {
+  flex: 1;
+}
+
+.center {
+  align-items: center;
+  justify-content: center;
+}
+
+.gutter {
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+/* ------------------------------ Typography ------------------------------ */
+
+.kicker {
+  font-size: var(--fs-xs);
+  color: var(--muted);
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.title {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  line-height: 1.1;
+}
+
+.display {
+  font-size: var(--fs-display);
+  font-weight: 700;
+  letter-spacing: -1.2px;
+  line-height: 1;
+}
+
+.label {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+
+.body {
+  font-size: var(--fs-md);
+  line-height: 1.5;
+}
+
+.mono-num {
+  font-weight: 500;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.subtle {
+  color: var(--subtle);
+}
+
+.accent {
+  color: var(--chip);
+}
+
+.danger {
+  color: var(--danger);
+}
+
+/* A croc-style text link: uppercase, small, with an arrow glyph after it. */
+.link {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ------------------------------- Hairlines ------------------------------ */
+
+.hr {
+  height: var(--hairline);
+  background-color: var(--line);
+}
+
+/* ------------------------------- Top bar -------------------------------- */
+
+.topbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 52px;
+  border-bottom: var(--hairline) solid var(--line);
+}
+
+.topbar-title {
+  flex: 1;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+/* ------------------------------ Icon button ----------------------------- */
+
+.iconbtn {
+  width: var(--tap);
+  height: var(--tap);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconbtn-bordered {
+  border: var(--hairline) solid var(--line);
+  background-color: var(--bg);
+}
+
+/* A square cell in a bordered strip (croc's icon group). The strip draws the
+   outer border; cells only draw a left hairline. */
+.cell {
+  height: var(--tap);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: var(--hairline) solid var(--line);
+}
+
+.cell:active,
+.iconbtn:active {
+  background-color: var(--panel-raised);
+}
+
+/* -------------------------------- Buttons ------------------------------- */
+
+.btn {
+  height: 46px;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border: var(--hairline) solid var(--line-strong);
+  background-color: var(--bg);
+}
+
+.btn:active {
+  background-color: var(--panel-raised);
+}
+
+.btn-text {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--fg);
+  border-color: var(--fg);
+}
+
+.btn-primary .btn-text {
+  color: var(--bg);
+}
+
+.btn-accent {
+  background-color: var(--chip);
+  border-color: var(--chip);
+}
+
+.btn-accent .btn-text {
+  color: var(--on-accent);
+}
+
+.btn-danger {
+  border-color: var(--danger);
+}
+
+.btn-danger .btn-text {
+  color: var(--danger);
+}
+
+.btn-ghost {
+  border-color: transparent;
+  background-color: transparent;
+}
+
+.btn-block {
+  align-self: stretch;
+}
+
+.btn-disabled {
+  opacity: 0.35;
+}
+
+/* -------------------------------- Panels -------------------------------- */
+
+/* A bordered block. Stack them with `margin-top: -1px` to share hairlines. */
+.panel {
+  border: var(--hairline) solid var(--line);
+  background-color: var(--panel);
+  display: flex;
+  flex-direction: column;
+}
+
+.panel + .panel {
+  margin-top: -1px;
+}
+
+.panel-pad {
+  padding: 14px;
+}
+
+/* Rows inside a panel, separated by hairlines. */
+.panel-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 14px;
+  border-top: var(--hairline) solid var(--line);
+}
+
+.panel-row:active {
+  background-color: var(--panel-raised);
+}
+
+/* Side-by-side cells that share one hairline. */
+.split {
+  display: flex;
+  flex-direction: row;
+}
+
+.split > .panel + .panel {
+  margin-top: 0;
+  margin-left: -1px;
+}
+
+/* Segmented control: bordered cells, the active one is inverted. */
+.seg {
+  display: flex;
+  flex-direction: row;
+  border: var(--hairline) solid var(--line-strong);
+  background-color: var(--bg);
+}
+
+.seg-item {
+  height: 34px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: var(--hairline) solid var(--line-strong);
+}
+
+.seg-item-first {
+  border-left-width: 0;
+}
+
+.seg-text {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.seg-item-on {
+  background-color: var(--fg);
+}
+
+.seg-item-on .seg-text {
+  color: var(--bg);
+}
+
+/* Tag (replaces the old pill): square, hairline, uppercase. */
+.pill {
+  height: 32px;
+  padding: 0 12px;
+  border: var(--hairline) solid var(--line-strong);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.pill-text {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--fg);
+  white-space: nowrap;
+}
+
+.pill-accent {
+  border-color: var(--fg);
+  background-color: var(--fg);
+}
+
+.pill-accent .pill-text {
+  color: var(--bg);
+}
+
+/* --------------------------------- Bento -------------------------------- */
+
+.bento {
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--gutter);
+}
+
+.bento-row {
+  display: flex;
+  flex-direction: row;
+  margin-top: -1px;
+}
+
+.bento-cell {
+  flex: 1;
+  border: var(--hairline) solid var(--line);
+  background-color: var(--panel);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.bento-cell:active {
+  background-color: var(--panel-raised);
+}
+
+.bento-cell + .bento-cell {
+  margin-left: -1px;
+}
+
+.bento-cover {
+  width: 100%;
+  background-color: var(--panel-raised);
+}
+
+.bento-caption {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  padding: 10px 12px 12px;
+  border-top: var(--hairline) solid var(--line);
+}
+
+.bento-count {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  line-height: 1;
+}
+
+/* --------------------------------- Sheets ------------------------------- */
+
+.overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sheet-backdrop {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--scrim);
+}
+
+.sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--bg);
+  border-top: var(--hairline) solid var(--line-strong);
+  /* Bottom padding, position and height come from Sheet (insets + keyboard). */
+  padding: 0 var(--gutter);
+  display: flex;
+  flex-direction: column;
+}
+
+.sheet-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 52px;
+  margin-bottom: 8px;
+  border-bottom: var(--hairline) solid var(--line);
+}
+
+.sheet-title {
+  flex: 1;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+/* --------------------------------- Toast -------------------------------- */
+
+.toast {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  height: 48px;
+  padding: 0 14px 0 16px;
+  background-color: var(--fg);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.toast-text {
+  flex: 1;
+  color: var(--bg);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.toast-action {
+  color: var(--bg);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  text-decoration: underline;
+  padding: 10px 0 10px 14px;
+}
+
+/* --------------------------------- Inputs ------------------------------- */
+
+.input {
+  height: 46px;
+  border: var(--hairline) solid var(--line-strong);
+  background-color: var(--bg);
+  padding: 0 12px;
+  font-family: var(--font);
+  font-size: var(--fs-md);
+  color: var(--fg);
+}
+
+/* ---------------------------------- Lists ------------------------------- */
+
+.list-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 56px;
+  border-bottom: var(--hairline) solid var(--line);
+}
+
+.list-row:active {
+  background-color: var(--panel-raised);
+}
+
+/* ------------------------------ Empty states ---------------------------- */
+
+.empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 32px;
+}
+
+/* ------------------------------ Navigation ------------------------------ */
+
+/* Every route in the stack is a layer; the top one slides in, a popped one slides out. */
+.layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg);
+}
+
+@keyframes layer-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes layer-out {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+.layer-enter {
+  animation: layer-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.layer-exit {
+  animation: layer-out 180ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+/* ------------------------------ Album icons ----------------------------- */
+
+/* The album's icon, pinned over the top-left of its cover. */
+.album-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg);
+  border: var(--hairline) solid var(--line);
+}
+
+.icon-picker {
+  border-top: var(--hairline) solid var(--line);
+  border-left: var(--hairline) solid var(--line);
+}
+
+.icon-pick {
+  width: 20%;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: var(--hairline) solid var(--line);
+  border-bottom: var(--hairline) solid var(--line);
+}
+
+.icon-pick:active,
+.icon-pick-on {
+  background-color: var(--panel-raised);
+}

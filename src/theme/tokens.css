@@ -1,0 +1,89 @@
+/*
+ * Chip design tokens — after getcroc.com.
+ * Black canvas, white ink, one hairline, zero radius, monospace everywhere.
+ * Two accents only: chip gold (favorites, the mark) and red (trash).
+ */
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 400;
+  src: url("https://cdn.jsdelivr.net/gh/JetBrains/JetBrainsMono@2.304/fonts/ttf/JetBrainsMono-Regular.ttf");
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 500;
+  src: url("https://cdn.jsdelivr.net/gh/JetBrains/JetBrainsMono@2.304/fonts/ttf/JetBrainsMono-Medium.ttf");
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-weight: 700;
+  src: url("https://cdn.jsdelivr.net/gh/JetBrains/JetBrainsMono@2.304/fonts/ttf/JetBrainsMono-Bold.ttf");
+}
+
+:root {
+  /* surfaces: dark is true black so AMOLED pixels switch off */
+  --bg: #000000;
+  --canvas: #0c0c0c;
+  --panel: #070707;
+  --panel-raised: #151515;
+  --line: #2e2e2e;
+  --line-strong: #5a5a5a;
+
+  /* ink */
+  --fg: #ffffff;
+  --muted: #a4a4a4;
+  --subtle: #6e6e6e;
+
+  /* accents (use sparingly) */
+  --chip: #f2b33d;
+  --chip-deep: #c98a14;
+  --danger: #ff5a4e;
+  --ok: #7ddc8a;
+  --on-accent: #0b0a05;
+
+  /* overlays: sheet backdrop, and the tint over the viewer's frosted bars */
+  --scrim: rgba(0, 0, 0, 0.7);
+  --frost: rgba(0, 0, 0, 0.6);
+
+  /* rhythm */
+  --gutter: 12px;
+  --gap: 0px;
+  --radius: 0px;
+  --radius-sm: 0px;
+  --hairline: 1px;
+  --tap: 48px;
+
+  /* type */
+  --font: "JetBrains Mono", monospace;
+  --fs-xs: 10px;
+  --fs-sm: 12px;
+  --fs-md: 14px;
+  --fs-lg: 18px;
+  --fs-xl: 26px;
+  --fs-display: 38px;
+
+  background-color: var(--bg);
+}
+
+/*
+ * The app follows the system theme (`useTheme` in `src/theme/palette.ts`).
+ * Dark is the :root default above. Keep both in sync with `palette.ts`.
+ */
+.theme-light {
+  --bg: #f4f3ee;
+  --canvas: #ffffff;
+  --panel: #faf9f5;
+  --panel-raised: #ffffff;
+  --line: #d6d4cb;
+  --line-strong: #9a978c;
+  --fg: #121411;
+  --muted: #5a5c57;
+  --subtle: #8c8e88;
+  --chip: #d9951a;
+  --chip-deep: #a86f0c;
+  --danger: #d93a2e;
+  --ok: #2f9a45;
+  --on-accent: #0b0a05;
+  --scrim: rgba(18, 20, 17, 0.45);
+  --frost: rgba(244, 243, 238, 0.72);
+}

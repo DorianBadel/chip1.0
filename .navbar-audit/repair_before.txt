@@ -1,0 +1,5 @@
+== DCIM/Camera
+-rw-rw---- 1 u0_a312 media_rw   4400889 2024-10-26 16:54 IMG_20241026_165455356.jpg
+== DCIM/Nature
+== Pictures/Beer
+-rw-rw---- 1 u0_a312 media_rw  1464868 2024-10-26 17:15 .trashed-1795623849-IMG_20241026_171536282.jpg

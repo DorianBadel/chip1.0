@@ -1,0 +1,26 @@
+source 'https://cdn.cocoapods.org/'
+source 'https://github.com/lynx-family/Specs.git'
+
+platform :ios, '15.0'
+
+target 'Chip' do
+  use_frameworks!
+
+  pod 'Lynx', '4.1.0', :subspecs => ['Framework']
+  # <svg> and <input> are XElements.
+  pod 'XElement', '4.1.0'
+  pod 'PrimJS', '4.1.1', :subspecs => ['quickjs', 'napi']
+
+  # Image (SDWebImage-based), log and http services.
+  pod 'LynxService', '4.1.0', :subspecs => ['Image', 'Log', 'Http']
+  pod 'SDWebImage', '5.15.5'
+  pod 'SDWebImageWebPCoder', '0.11.0'
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
+  end
+end
